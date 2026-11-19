@@ -787,6 +787,10 @@
   .series-item[data-part="III"]{--si-accent:var(--part-3);}
 /* 下肢だけ（2026-10-30・外部監査）: 特典の角のリボンを FREE→INCLUDED。キャンセル時に6,000円をいただく条件と「無料」の表示が食い違わないように。上肢LPの add_css.txt とはここだけ違う */
 .ben::after{content:"INCLUDED"; letter-spacing:0.08em;}
+
+  /* 2026-11-18 改行を文節で（代表「改行がおかしい」） */
+  body{word-break:auto-phrase;}
+  .ph{display:inline-block;}
 </style>
 </head>
 <body data-part="III">
@@ -804,12 +808,11 @@
   <p class="hero-sub">本研修が扱うのは、<b>筋と筋の間、および筋膜層間に生じた滑走性の低下</b>です。下肢を骨盤帯から足部までの運動連鎖として捉え、<b>滑走性の低下を解除し、関節適合性を改善する。</b>結果的に荷重機能を高める——その効果を、<b>5時間、ひたすら実技</b>で体得していただく一日。<b>赤羽根良和</b>が、<b>たった12名</b>にだけ直接お伝えします。</p>
 
   <div class="cta-hero">
-    <!-- 受付開始（11/19 20:30）になったら、下の予告ブロックを「受付中」の文面に書き換え（削除しない）、このコメント内CTAを有効化する。申込URLは公開ソースに出さないため受付開始時に差し込む（README「申込URL」）
-    <a class="cta crim" href="{{申込URL}}" rel="noopener">最後の一日に申し込む</a> -->
+    <a class="cta crim" href="https://therafor.jp/p/r/3lsnkcY8" rel="noopener">この一日に申し込む</a>
     <div class="drop-notice">
-      <span class="dn-label">一般受付開始</span>
+      <span class="dn-label">一般受付中</span>
       <span class="dn-date">2026.11.19<span class="dn-day">THU</span><span class="dn-time">20:30</span></span>
-      <span class="dn-sub"><b>一般受付でご案内できるのは、11月18日（水）時点で残り3席です。</b><br>第二回（上肢）の受講者の方の優先受付は11月18日（水）23:59までのため、一般のお席が少なくなる場合があります。</span>
+      <span class="dn-sub"><b><span class="ph">一般受付で</span><span class="ph">ご案内できるのは、</span><span class="ph">11月19日（木）時点で</span><span class="ph">残り2席です。</span></b><br><span class="ph">お席の確保は、</span><span class="ph">決済（入金）の</span><span class="ph">確認後です。</span></span>
     </div>
     <p class="cta-note">
       <span class="cta-date">2026.12.27<span class="cd-day">SUN</span><span class="cd-time">10:00–15:00</span></span>
@@ -1267,12 +1270,11 @@
         <p class="sa-head"><span class="sa-icon">!</span>お席の確保について、ひとつだけご注意ください</p>
         <p class="sa-body"><span class="o">お申込み後、決済（入金）が確認できた時点で、お席が確保されます。</span>お申込みだけでは、まだお席が確定しない点にご留意ください。定員は<span class="sa-strong">12名</span>と少人数で、<span class="sa-strong">第一回は受付開始の当日に完売しました。</span>決済を完了された方から順にお席が埋まってまいります。<span class="sa-strong">三部作のうち、下肢を扱うのはこの最終回だけです。</span>お早めに決済までお進めいただけますと幸いです。</p>
       </div>
-      <!-- 受付開始（11/19 20:30）になったら、下の予告ブロックを「受付中」の文面に書き換え（削除しない）、このコメント内CTAを有効化する。申込URLは公開ソースに出さないため受付開始時に差し込む（README「申込URL」）
-      <a class="cta crim" href="{{申込URL}}" rel="noopener" style="margin-top:8px;">最後の一日に申し込む</a> -->
+      <a class="cta crim" href="https://therafor.jp/p/r/3lsnkcY8" rel="noopener" style="margin-top:8px;">この一日に申し込む</a>
       <div class="drop-notice" style="margin-top:8px;">
-        <span class="dn-label">一般受付開始</span>
+        <span class="dn-label">一般受付中</span>
         <span class="dn-date">2026.11.19<span class="dn-day">THU</span><span class="dn-time">20:30</span></span>
-        <span class="dn-sub"><b>一般受付でご案内できるのは、11月18日（水）時点で残り3席です。</b><br>第二回（上肢）の受講者の方の優先受付は11月18日（水）23:59までのため、一般のお席が少なくなる場合があります。</span>
+        <span class="dn-sub"><b><span class="ph">一般受付で</span><span class="ph">ご案内できるのは、</span><span class="ph">11月19日（木）時点で</span><span class="ph">残り2席です。</span></b><br><span class="ph">お席の確保は、</span><span class="ph">決済（入金）の</span><span class="ph">確認後です。</span></span>
       </div>
       <p class="cta-note">定員12名・筋の触診ができる方が対象です</p>
     </div>
@@ -1407,7 +1409,7 @@
       <h2 class="sec-title">よくある質問</h2>
     </div>
     <div class="faq">
-      <details><summary>受付はいつから始まりますか？</summary><div>一般受付は2026年11月19日（木）20:30に開始します。第二回（上肢・11月15日）の受講者の方には、開催当日の11月15日（日）から18日（水）23:59まで優先受付をご案内しています。一般受付でご案内できるのは、11月18日（水）時点で残り3席です。なお、お席が確保されるのは決済（入金）の確認後です。</div></details>
+      <details><summary>受付はいつから始まりますか？</summary><div>一般受付は2026年11月19日（木）20:30に開始しました。第二回（上肢・11月15日）の受講者の方には、開催当日の11月15日（日）から18日（水）23:59まで優先受付をご案内しています。一般受付でご案内できるのは、11月19日（木）時点で残り2席です。なお、お席が確保されるのは決済（入金）の確認後です。</div></details>
       <details><summary>触診に自信がありません。参加できますか？</summary><div>本研修は「筋の触診ができること」を前提とした実技講義です。触診が曖昧なままでは、滑走性の低下を触知することも操作することもできません。ご参加までに、大殿筋・中殿筋・小殿筋・深層外旋六筋・腸腰筋・大腿四頭筋（大腿直筋は近位部・外側広筋・中間広筋・内側広筋は遠位部）・鵞足筋（特に縫工筋）・ハムストリングス（特に半膜様筋・大腿二頭筋短頭）・内転筋群・腓腹筋・ヒラメ筋・前脛骨筋・腓骨筋群・後脛骨筋・長趾屈筋・長母趾屈筋を確実に触り分けられる状態と、起始・停止・走行・層関係の解剖学的理解を済ませてからお越しください。経験年数そのものは問いません。</div></details>
       <details><summary>第一回（体幹）・第二回（上肢）を受講していませんが、参加できますか？</summary><div>はい、問題ありません。各回は単体で完結する構成です。最終回では、下肢を扱うにあたって前提となる考え方から入りますので、今回が初めてのご参加でも支障なく進めていただけます。ただし、筋の触診ができることは前提となります（上の「触診に自信がありません」をご覧ください）。</div></details>
       <details><summary>他の回（体幹・上肢）と内容は重なりますか？</summary><div>扱う部位が異なります。第一回は体幹（頚部・胸椎・胸郭）に対する関節操作とハンドリング、第二回は上肢に対する筋間の滑走操作と関節適合性の改善でした。最終回は、下肢を骨盤帯から足部までの運動連鎖として捉え、筋間の滑走操作と関節適合性の改善を行います。第二回と手技の軸は共通しますが、評価と操作の対象となる筋・関節は下肢のものです。</div></details>
@@ -1456,12 +1458,11 @@
         <p class="sa-head"><span class="sa-icon">!</span>お席の確保について</p>
         <p class="sa-body"><span class="o">決済（入金）が確認できた時点で、お席が確保されます。</span>お申込みだけではお席が確定しない点にご留意ください。定員<span class="sa-strong">12名</span>の少人数制です。<span class="sa-strong">三部作のうち、下肢を扱うのはこの最終回だけです。</span>お早めに決済までお進めいただけますと幸いです。</p>
       </div>
-      <!-- 受付開始（11/19 20:30）になったら、下の予告ブロックを「受付中」の文面に書き換え（削除しない）、このコメント内CTAを有効化する。申込URLは公開ソースに出さないため受付開始時に差し込む（README「申込URL」）
-      <a class="cta" href="{{申込URL}}" rel="noopener">今すぐ、最後の一日に申し込む</a> -->
+      <a class="cta" href="https://therafor.jp/p/r/3lsnkcY8" rel="noopener"><span class="ph">今すぐ、</span><span class="ph">この一日に申し込む</span></a>
       <div class="drop-notice">
-        <span class="dn-label">一般受付開始</span>
+        <span class="dn-label">一般受付中</span>
         <span class="dn-date">2026.11.19<span class="dn-day">THU</span><span class="dn-time">20:30</span></span>
-        <span class="dn-sub"><b>一般受付でご案内できるのは、11月18日（水）時点で残り3席です。</b><br>第二回（上肢）の受講者の方の優先受付は11月18日（水）23:59までのため、一般のお席が少なくなる場合があります。</span>
+        <span class="dn-sub"><b><span class="ph">一般受付で</span><span class="ph">ご案内できるのは、</span><span class="ph">11月19日（木）時点で</span><span class="ph">残り2席です。</span></b><br><span class="ph">お席の確保は、</span><span class="ph">決済（入金）の</span><span class="ph">確認後です。</span></span>
       </div>
       <p class="cta-note">
         <span class="cta-date">2026年12月27日（日）<span class="cd-time">10:00–15:00</span></span>
